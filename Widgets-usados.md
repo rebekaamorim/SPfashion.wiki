@@ -1,6 +1,6 @@
 ### Visão geral de cada tela
 
-#### A seguir temos especificando quais widgets foram pretendemos usar em cada tela, e determinando quais telas serão estáticas ou dinâmicas:
+#### A seguir temos especificado quais widgets pretendemos usar em cada tela, e quais telas serão estáticas ou dinâmicas:
 | Nome da Tela | Tipo | Widgets usados |
 | -------- | -------- | -------- |
 | Login | Estática | "" |

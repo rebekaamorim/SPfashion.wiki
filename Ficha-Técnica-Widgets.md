@@ -141,4 +141,4 @@ LinearProgressIndicator({[Key](https://api.flutter.dev/flutter/foundation/Key-cl
 
 #### Métodos
 - createElement (): cria um widget;
-- createState () : cria um estado mutável para o botão
+- createState () : cria um estado mutável para o widget

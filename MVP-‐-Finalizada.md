@@ -1,5 +1,5 @@
 Link do Vídeo da Navegação das telas
-https://youtube.com/shorts/YfZCWscnLMY
+https://youtube.com/shorts/xxe9gD_qDvw
 
 ## Descrição 
 <p>O MVP do aplicativo consiste em quatro telas, login, menu, eventos e sobre o evento. Juntas elas dão uma visão geral do sistema, sendo a tela "Login" responsável por indicar a necessidade de implementações de verificações de cadastro e login de usuário para acessar o aplicativo. Já a tela "Menu", é responsável por dar uma visão geral de todas as funcionalidades do app, facilitando o acesso. Por fim, as duas últimas está relacionada com o objetivo principal do app: apresentar os eventos. Nesse sentido, a tela de eventos exibe várias opções de eventos e a sobre exibe informações dos mesmos.</p>

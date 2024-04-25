@@ -1,6 +1,10 @@
 Link do Vídeo da Navegação das telas
 https://youtube.com/shorts/YfZCWscnLMY
 
+## Descrição 
+O MVP do aplicativo consiste em quatro telas, login, menu, eventos e sobre o evento. Juntas elas dão uma visão geral do sistema, sendo a tela "Login" responsável por indicar a necessidade de implementações de verificações de cadastro e login de usuário para acessar o aplicativo. Já a tela "Menu", é responsável por dar uma visão geral de todas as funcionalidades do app, facilitando o acesso. Por fim, as duas últimas está relacionada com o objetivo principal do app: apresentar os eventos. Nesse sentido, a tela de eventos exibe várias opções de eventos e a sobre exibe informações dos mesmos.
+Olhando para o desenvolvimento do app, basicamente consistiu em colocar elementos pre-determinados anteriormente, porém foi necessário implementar para conseguir alinhar os widget, adicionar margens, arredondar bordas, entre outras.
+
 ### Tela Login
 ![image](https://github.com/rebekaamorim/SPfashion/assets/127617481/7d190a16-bf13-4fe8-8486-dde7a18d7b4e)
 

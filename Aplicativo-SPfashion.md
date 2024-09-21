@@ -13,4 +13,4 @@
 ![protótipo](https://github.com/rebekaamorim/SPfashion/assets/127617481/4b5b7444-678e-4634-875d-610fc5358901)
 
 ## Execução do App
-[!(./video/Funcionamento do App.mp4)
+Você pode assistir ao vídeo clicando [aqui](./video/Funcionamento do App.mp4).
